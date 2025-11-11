@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: black;
+}
+
+
+.header {
+    color: white;
+    padding: 15px 20px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+
+
+.header-content {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.icon-search {
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.profile {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+
+.stories {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+.story {
+    text-align: center;
+}
+
+.story img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid #ffffff30;
+}
+
+.story p {
+    font-size: 13px;
+    margin-top: 5px;
+    color: white;
+}
+
+
+.chat-panel {
+    background: white;
+    margin-top: 80px;
+    border-top-left-radius: 35px;
+    border-top-right-radius: 35px;
+    padding: 20px;
+    padding-bottom: 110px;
+}
+
+
+.drag-bar {
+    width: 40px;
+    height: 5px;
+    background: #ddd;
+    border-radius: 5px;
+    margin: 0 auto 15px;
+}
+
+
+.chat-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.chat-item img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+
+.text {
+    margin-left: 15px;
+}
+
+.text h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.text p {
+    font-size: 13px;
+    color: #777;
+}
+
+.meta {
+    margin-left: auto;
+    text-align: right;
+}
+
+.badge {
+    display: inline-block;
+    background: #0bb68a;
+    color: white;
+    padding: 3px 9px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.badge.red {
+    background: #ff4b4b;
+}
+
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+.nav-item {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+}
+
+.nav-item span {
+    display: block;
+    font-size: 12px;
+}
+
+.nav-item.active {
+    color: #0bb68a;
+    font-weight: bold;
+}
